@@ -1,0 +1,43 @@
+<!-- Developer: Michael Heflin-Williams-->
+<!-- JavaScript Course Day 1-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day & Night</title>
+  </head>
+  <body>
+    <h1 id="heading">Pick a Theme</h1>
+    <button id="daybtn">Day Mode</button>
+    <button id="nightbtn">Night Mode</button>
+    <button id="islandbtn">Island Mode</button>
+
+    <script>
+      let heading = document.getElementById("heading");
+      let daybtn = document.getElementById("daybtn");
+      let nightbtn = document.getElementById("nightbtn");
+      let islandbtn = document.getElementById("islandbtn");
+
+      function changeTheme(color, background) {
+        document.body.style.backgroundColor = background;
+        heading.style.color = color;
+      }
+      daybtn.addEventListener("click", function () {
+        changeTheme("black", "white");
+      });
+      nightbtn.addEventListener("click", function () {
+        changeTheme("white", "black");
+      });
+      /*
+      islandbtn.addEventListener("click", function () {
+        changeTheme("red", "lightblue");
+      });
+      */
+      islandbtn.addEventListener("hover", function () {
+        changeTheme("red", "lightblue");
+      });
+    </script>
+  </body>
+</html>
